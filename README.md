@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/github-banner.svg" alt="Mohammed Taaha Tahseem — AI/ML Engineer and Full-Stack Developer" width="100%"/>
+  <img src="assets/AI-Powered%20Ocean%20Surveillance%20Banner.png" alt="Mohammed Taaha Tahseem — AI/ML Engineer and Full-Stack Developer" width="100%"/>
 </p>
 
 <!--
