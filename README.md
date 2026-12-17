@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/github-banner.svg" alt="Mohammed Taaha Tahseem — AI/ML Engineer and Full-Stack Developer" width="100%"/>
+</p>
+
 <!--
   GitHub profile README for @taaha2627
   Keep project status and technology claims aligned with the actual repositories.
